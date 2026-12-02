@@ -32,7 +32,7 @@ Check official pricing and terms before creating an instance:
 
 ### Vercel setup
 
-Create a **Vite** project `kc-ledger` linked to `PerezChris99/kc-ledger`, root `./`, build command `npm run build`, output directory `dist`. Keep the Python WSGI function `api/index.py` in the same origin. `vercel.json` routes `/api/*` to Django, serves static PWA assets via CDN and an authenticated daily cron route. Existing GitHub Actions deploy automation is intentionally gated and will not automatically publish production without owner configuration.
+Create a **Vite** project `kc-ledger` linked to `PerezChris99/kc-ledger`, root `./`, install command `npm ci --include=dev`, build command `npm run build`, output directory `dist`. Keep the Python WSGI function `api/index.py` in the same origin. `vercel.json` routes `/api/*` to Django, serves static PWA assets via CDN and an authenticated daily cron route. Existing GitHub Actions deploy automation is intentionally gated and will not automatically publish production without owner configuration.
 
 Set Vercel **Production** private env entries:
 - `DATABASE_URL` — pooled TLS PostgreSQL URL
